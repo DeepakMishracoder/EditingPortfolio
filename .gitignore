@@ -2,3 +2,6 @@ node_modules/
 dist/
 .env
 .env.local
+# Root-level assets (served from public/ instead)
+image/
+Videos/
